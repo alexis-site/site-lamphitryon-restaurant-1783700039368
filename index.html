@@ -1,0 +1,1475 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>L'Amphitryon | Restaurant Gastronomique Traditionnel à Pézenas</title>
+    <meta name="description" content="Découvrez L'Amphitryon à Pézenas. Une cuisine française traditionnelle et raffinée au cœur du centre historique. Produits frais, spécialités locales et terrasse chaleureuse.">
+    <meta name="keywords" content="L'Amphitryon, restaurant Pezenas, gastronomie française, cuisine traditionnelle, magret de canard, seiches a la rouille, restaurant Herault">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.lamphitryon-pezenas.fr">
+
+    <meta property="og:type" content="restaurant.restaurant">
+    <meta property="og:title" content="L'Amphitryon | Restaurant Gastronomique Traditionnel à Pézenas">
+    <meta property="og:description" content="Une expérience gastronomique authentique au cœur de Pézenas. Produits de qualité, cadre en pierres anciennes et ambiance feutrée.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="https://www.lamphitryon-pezenas.fr">
+    <meta property="og:site_name" content="L'Amphitryon">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="L'Amphitryon | Restaurant Traditionnel à Pézenas">
+    <meta name="twitter:description" content="Plats raffinés et ambiance chaleureuse à Pézenas. Réservez votre table en ligne.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "L'Amphitryon",
+      "image": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80",
+      "@id": "https://www.lamphitryon-pezenas.fr/#restaurant",
+      "url": "https://www.lamphitryon-pezenas.fr",
+      "telephone": "+33467901184",
+      "priceRange": "€€-€€€",
+      "servesCuisine": "French, Traditional",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5 Rue Maréchal Plantavint",
+        "addressLocality": "Pézenas",
+        "postalCode": "34120",
+        "addressCountry": "FR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "43.4601",
+        "longitude": "3.4224"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "19:30",
+        "closes": "23:00"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "666"
+      }
+    }
+    </script>
+
+    <style>
+        /* -------------------------------------------------------------
+           1. CORE VARIABLES & RESET
+        ------------------------------------------------------------- */
+        :root {
+            --primary-cream: #FDFBF7;
+            --primary-beige: #F4EFE6;
+            --accent-gold: #C5A059;
+            --accent-gold-hover: #A38043;
+            --text-dark: #1C1A17;
+            --text-muted: #5C5852;
+            --bg-dark: #0F0E0D;
+            --font-title: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+            --transition-smooth: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            --transition-fast: all 0.3s ease;
+            --shadow-premium: 0 20px 40px rgba(0,0,0,0.04);
+            --shadow-hover: 0 30px 60px rgba(197, 160, 89, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            background-color: var(--primary-cream);
+            color: var(--text-dark);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-title);
+            font-weight: 400;
+            color: var(--text-dark);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-fast);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* Classes d'animation d'entrée au scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: var(--transition-smooth);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* -------------------------------------------------------------
+           2. COMPOSANTS RÉUTILISABLES (BOUTONS, TITRES)
+        ------------------------------------------------------------- */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.95rem 2.2rem;
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            border: 1px solid transparent;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn-gold {
+            background-color: var(--accent-gold);
+            color: white;
+        }
+
+        .btn-gold:hover {
+            background-color: var(--accent-gold-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border-color: rgba(255, 255, 255, 0.4);
+            color: white;
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            border-color: white;
+            background: rgba(255,255,255,0.1);
+            transform: translateY(-2px);
+        }
+
+        .btn-dark {
+            background-color: var(--text-dark);
+            color: var(--primary-cream);
+        }
+
+        .btn-dark:hover {
+            background-color: var(--accent-gold);
+            transform: translateY(-2px);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4.5rem auto;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.25em;
+            color: var(--accent-gold);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            line-height: 1.2;
+            color: var(--text-dark);
+        }
+
+        .section-title span {
+            font-style: italic;
+            font-family: var(--font-title);
+        }
+
+        .divider {
+            width: 60px;
+            height: 1px;
+            background-color: var(--accent-gold);
+            margin: 1.5rem auto 0 auto;
+        }
+
+        /* -------------------------------------------------------------
+           3. NAVBAR STRUCTURE
+        ------------------------------------------------------------- */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1.5rem 4rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: var(--transition-smooth);
+            background: transparent;
+        }
+
+        .navbar.scrolled {
+            padding: 1rem 4rem;
+            background-color: rgba(15, 14, 13, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .navbar.scrolled .nav-link {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .navbar.scrolled .nav-link:hover, 
+        .navbar.scrolled .nav-link.active {
+            color: var(--accent-gold);
+        }
+
+        .navbar.scrolled .logo {
+            color: white;
+        }
+
+        .logo {
+            font-family: var(--font-title);
+            font-size: 1.8rem;
+            letter-spacing: 0.05em;
+            color: white;
+            font-weight: 600;
+        }
+
+        .logo span {
+            color: var(--accent-gold);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2.5rem;
+        }
+
+        .nav-link {
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: var(--accent-gold);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            z-index: 1100;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 25px;
+            height: 2px;
+            background-color: white;
+            margin: 5px 0;
+            transition: var(--transition-fast);
+        }
+
+        /* -------------------------------------------------------------
+           4. HERO SECTION
+        ------------------------------------------------------------- */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(to bottom, rgba(15,14,13,0.5), rgba(15,14,13,0.85)), 
+                              url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            transform: scale(1.05);
+            transition: transform 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 900px;
+            padding: 0 2rem;
+        }
+
+        .hero-rating {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--accent-gold);
+            letter-spacing: 0.1em;
+            margin-bottom: 1.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hero h1 {
+            font-size: 5.5rem;
+            color: white;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-subtitle {
+            font-family: var(--font-body);
+            font-weight: 300;
+            font-size: 1.3rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--primary-beige);
+            margin-bottom: 3rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-bottom: 4rem;
+        }
+
+        .hero-meta {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            padding-top: 2rem;
+            max-width: 750px;
+            margin-0: auto;
+        }
+
+        .meta-item {
+            text-align: left;
+        }
+
+        .meta-item span {
+            display: block;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--accent-gold);
+            margin-bottom: 0.3rem;
+        }
+
+        .meta-item p {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 300;
+        }
+
+        /* -------------------------------------------------------------
+           5. SECTION À PROPOS
+        ------------------------------------------------------------- */
+        .about {
+            padding: 9rem 4rem;
+            background-color: var(--primary-cream);
+        }
+
+        .about-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: center;
+        }
+
+        .about-images {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+
+        .about-img-1 {
+            grid-column: 1 / span 10;
+            grid-row: 1;
+            z-index: 2;
+            box-shadow: var(--shadow-premium);
+            border: 8px solid white;
+        }
+
+        .about-img-2 {
+            grid-column: 4 / -1;
+            grid-row: 1;
+            padding-top: 40%;
+            z-index: 1;
+            transform: translateY(25%);
+            filter: brightness(0.9);
+        }
+
+        .about-content .section-subtitle {
+            text-align: left;
+        }
+
+        .about-title {
+            font-size: 3rem;
+            line-height: 1.2;
+            margin-bottom: 2rem;
+        }
+
+        .about-text {
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            font-size: 1.05rem;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .feature-tag {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .feature-tag::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            background-color: var(--accent-gold);
+            border-radius: 50%;
+        }
+
+        /* -------------------------------------------------------------
+           6. SECTION SPÉCIALITÉS (MENU CARDS)
+        ------------------------------------------------------------- */
+        .specialties {
+            padding: 9rem 4rem;
+            background-color: var(--primary-beige);
+        }
+
+        .specialties-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+        }
+
+        .menu-card {
+            background-color: var(--primary-cream);
+            border-radius: 0;
+            overflow: hidden;
+            box-shadow: var(--shadow-premium);
+            transition: var(--transition-smooth);
+        }
+
+        .menu-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .menu-card-img {
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .menu-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .menu-card:hover .menu-card-img img {
+            transform: scale(1.08);
+        }
+
+        .menu-card-content {
+            padding: 2.5rem;
+            text-align: center;
+        }
+
+        .menu-card-title {
+            font-size: 1.6rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .menu-card-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            font-weight: 300;
+        }
+
+        /* -------------------------------------------------------------
+           7. SECTION POURQUOI NOUS CHOISIR
+        ------------------------------------------------------------- */
+        .features-banner {
+            padding: 7rem 4rem;
+            background-color: var(--bg-dark);
+            color: white;
+        }
+
+        .features-banner-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 3rem;
+        }
+
+        .feature-box {
+            text-align: center;
+        }
+
+        .feature-box h4 {
+            color: white;
+            font-size: 1.3rem;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-box p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+            font-weight: 300;
+        }
+
+        .feature-icon {
+            color: var(--accent-gold);
+            font-size: 2rem;
+            display: inline-block;
+            margin-bottom: 0.5rem;
+        }
+
+        /* -------------------------------------------------------------
+           8. SECTION AVIS CLIENTS (SLIDER)
+        ------------------------------------------------------------- */
+        .reviews {
+            padding: 9rem 4rem;
+            background-color: var(--primary-cream);
+            overflow: hidden;
+        }
+
+        .reviews-container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .reviews-slider {
+            position: relative;
+            height: 220px;
+        }
+
+        .review-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.6s ease, visibility 0.6s ease;
+            text-align: center;
+        }
+
+        .review-slide.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .stars {
+            color: var(--accent-gold);
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .review-text {
+            font-family: var(--font-title);
+            font-size: 1.6rem;
+            font-style: italic;
+            color: var(--text-dark);
+            line-height: 1.5;
+            margin-bottom: 1.5rem;
+        }
+
+        .review-author {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--text-muted);
+        }
+
+        .reviews-global {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--primary-beige);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .reviews-global strong {
+            color: var(--text-dark);
+        }
+
+        /* -------------------------------------------------------------
+           9. SECTION GALERIE (MASONRY-STYLE GRID)
+        ------------------------------------------------------------- */
+        .gallery {
+            padding: 9rem 4rem;
+            background-color: var(--primary-beige);
+        }
+
+        .gallery-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            height: 350px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-item-1 { grid-column: span 4; height: 450px; }
+        .gallery-item-2 { grid-column: span 5; height: 450px; }
+        .gallery-item-3 { grid-column: span 3; height: 450px; }
+        .gallery-item-4 { grid-column: span 5; height: 380px; }
+        .gallery-item-5 { grid-column: span 7; height: 380px; }
+
+        /* -------------------------------------------------------------
+           10. INFORMATIONS PRATIQUES & FAQ
+        ------------------------------------------------------------- */
+        .practical-info {
+            padding: 9rem 4rem;
+            background-color: var(--primary-cream);
+        }
+
+        .practical-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+        }
+
+        .info-card {
+            background-color: var(--primary-beige);
+            padding: 3.5rem;
+            box-shadow: var(--shadow-premium);
+        }
+
+        .info-card h3 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-details {
+            margin-bottom: 2.5rem;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.06);
+            font-size: 0.95rem;
+        }
+
+        .info-row span:first-child {
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        .info-row span:last-child {
+            font-weight: 500;
+            text-align: right;
+        }
+
+        .info-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .info-buttons .btn {
+            flex: 1;
+        }
+
+        /* Accorodeon FAQ */
+        .faq-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--primary-beige);
+            padding-bottom: 1rem;
+        }
+
+        .faq-trigger {
+            width: 100%;
+            background: none;
+            border: none;
+            text-align: left;
+            padding: 1rem 0;
+            font-family: var(--font-title);
+            font-size: 1.3rem;
+            color: var(--text-dark);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-trigger::after {
+            content: '+';
+            font-family: var(--font-body);
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+            transition: var(--transition-fast);
+        }
+
+        .faq-item.active .faq-trigger::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .faq-content p {
+            padding-bottom: 1rem;
+        }
+
+        /* -------------------------------------------------------------
+           11. FORMULAIRE DE CONTACT
+        ------------------------------------------------------------- */
+        .contact {
+            padding: 9rem 4rem;
+            background-color: var(--primary-beige);
+        }
+
+        .contact-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--primary-cream);
+            padding: 4.5rem;
+            box-shadow: var(--shadow-premium);
+        }
+
+        .contact-form .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group-full {
+            grid-column: span 2;
+        }
+
+        .form-group label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.6rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .form-group input, .form-group textarea {
+            background-color: var(--primary-beige);
+            border: 1px solid transparent;
+            padding: 1rem;
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            transition: var(--transition-fast);
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-gold);
+            background-color: white;
+        }
+
+        .contact-form .btn {
+            width: 100%;
+        }
+
+        /* -------------------------------------------------------------
+           12. FOOTER
+        ------------------------------------------------------------- */
+        .footer {
+            background-color: var(--bg-dark);
+            color: rgba(255, 255, 255, 0.6);
+            padding: 6rem 4rem 3rem 4rem;
+            font-size: 0.9rem;
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding-bottom: 4rem;
+        }
+
+        .footer-brand h2 {
+            color: white;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .footer-heading {
+            color: white;
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links display: flex;
+        .footer-links flex-direction: column;
+        .footer-links gap: 0.8rem;
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .social-links a:hover {
+            color: var(--accent-gold);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+        }
+
+        /* -------------------------------------------------------------
+           13. RESPONSIVE DESIGN (MEDIA QUERIES)
+        ------------------------------------------------------------- */
+        @media (max-width: 1024px) {
+            .navbar { padding: 1.5rem 2rem; }
+            .navbar.scrolled { padding: 1rem 2rem; }
+            .hero h1 { font-size: 4rem; }
+            .about, .specialties, .features-banner, .reviews, .gallery, .practical-info, .contact { padding: 6rem 2rem; }
+            .about-grid, .practical-grid { grid-template-columns: 1fr; gap: 4rem; }
+            .about-img-2 { padding-top: 25%; }
+            .specialties-grid { grid-template-columns: 1fr 1fr; }
+            .features-banner-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                height: 100vh;
+                background-color: var(--bg-dark);
+                flex-direction: column;
+                justify-content: center;
+                gap: 2rem;
+                transition: var(--transition-smooth);
+                z-index: 1000;
+            }
+
+            .nav-menu.active {
+                right: 0;
+            }
+
+            .hamburger { display: block; }
+            .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+            .hamburger.active span:nth-child(2) { opacity: 0; }
+            .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(7px, -7px); }
+            
+            .navbar.scrolled .hamburger span { background-color: white; }
+
+            .hero h1 { font-size: 3rem; }
+            .hero-subtitle { font-size: 1rem; }
+            .hero-meta { flex-direction: column; gap: 1.5rem; text-align: center; }
+            .meta-item { text-align: center; }
+            .hero-buttons { flex-direction: column; gap: 1rem; width: 100%; max-width: 300px; margin: 0 auto 2rem auto; }
+
+            .specialties-grid { grid-template-columns: 1fr; }
+            .features-banner-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+            
+            .gallery-grid { display: flex; flex-direction: column; }
+            .gallery-item { height: 300px !important; }
+
+            .contact-form .form-grid { grid-template-columns: 1fr; }
+            .form-group-full { grid-column: span 1; }
+            .contact-container { padding: 2.5rem 1.5rem; }
+
+            .footer-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+            .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar" aria-label="Navigation principale">
+        <a href="#" class="logo">L'Amphitryon<span>.</span></a>
+        
+        <button class="hamburger" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-menu">
+            <li><a href="#" class="nav-link active">Accueil</a></li>
+            <li><a href="#about" class="nav-link">À propos</a></li>
+            <li><a href="#specialties" class="nav-link">Spécialités</a></li>
+            <li><a href="#gallery" class="nav-link">Galerie</a></li>
+            <li><a href="#reviews" class="nav-link">Avis</a></li>
+            <li><a href="#practical" class="nav-link">Informations</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="#contact" class="btn btn-gold" style="padding: 0.6rem 1.5rem; font-size: 0.75rem;">Réserver</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-rating">
+                <span>★ 4,7/5</span>
+                <span style="opacity: 0.5;">|</span>
+                <span>666 avis Google</span>
+            </div>
+            <h1>L'Amphitryon</h1>
+            <p class="hero-subtitle">Cuisine traditionnelle de Pézenas</p>
+            
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-gold">Réserver une table</a>
+                <a href="#specialties" class="btn btn-outline">Voir le menu</a>
+            </div>
+
+            <div class="hero-meta">
+                <div class="meta-item">
+                    <span>Adresse</span>
+                    <p>5 Rue Maréchal Plantavint, 34120 Pézenas</p>
+                </div>
+                <div class="meta-item">
+                    <span>Téléphone</span>
+                    <p>04 67 90 11 84</p>
+                </div>
+                <div class="meta-item">
+                    <span>Horaires</span>
+                    <p>Ouvert le soir dès 19h30</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="about reveal">
+            <div class="about-grid">
+                <div class="about-images">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=600&q=80" alt="Salle de restaurant chaleureuse à Pézenas" class="about-img-1" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=500&q=80" alt="Détail table dressée élégante" class="about-img-2" loading="lazy">
+                </div>
+                <div class="about-content">
+                    <span class="section-subtitle">Une institution locale</span>
+                    <h2 class="about-title">L'art de recevoir et de <span>savourer</span></h2>
+                    <p class="about-text">
+                        L'Amphitryon vous accueille au cœur du centre historique de Pézenas pour découvrir une cuisine française traditionnelle préparée avec passion. Installé dans un écrin de vieilles pierres, notre établissement met à l'honneur les spécialités locales au rythme des saisons.
+                    </p>
+                    <p class="about-text" style="margin-top: -1.5rem; margin-bottom: 2.5rem;">
+                        Chaque assiette raconte l'histoire du terroir occitan, sublimée par une attention constante portée à la qualité de nos produits et au confort de nos hôtes.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-tag">Cuisine locale et de saison</div>
+                        <div class="feature-tag">Produits de haute qualité</div>
+                        <div class="feature-tag">Spécialités de Pézenas</div>
+                        <div class="feature-tag">Service attentionné</div>
+                        <div class="feature-tag">Terrasse ombragée</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="specialties" class="specialties reveal">
+            <div class="section-header">
+                <span class="section-subtitle">Suggestion du chef</span>
+                <h2 class="section-title">Nos <span>Spécialités</span> Incontournables</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="specialties-grid">
+                <article class="menu-card">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1514944288352-fffac99f0bdf?auto=format&fit=crop&w=600&q=80" alt="Magret de Canard rôti" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Magret de Canard</h3>
+                        <p class="menu-card-desc">Cuit rosé, réduction de jus au miel local et romarin sauvage, accompagné de son écrasé de pommes de terre truffé.</p>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?auto=format&fit=crop&w=600&q=80" alt="Seiches à la Rouille traditionnelle" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Seiches à la Rouille</h3>
+                        <p class="menu-card-desc">Recette traditionnelle languedocienne, seiches fondantes mijotées, aïoli lié et pommes vapeurs safranées.</p>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <div class="menu-card-img">
+                        <img src="https://images.unsplash.com/photo-1508737027454-e6454ef45afd?auto=format&fit=crop&w=600&q=80" alt="Nougat Glacé maison" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Nougat Glacé</h3>
+                        <p class="menu-card-desc">Création maison onctueuse aux fruits secs torréfiés, miel de garrigue et coulis acidulé de fruits rouges de la région.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="features-banner reveal">
+            <div class="features-banner-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">⚜️</div>
+                    <h4>Cuisine traditionnelle</h4>
+                    <p>Le respect absolu des recettes et du patrimoine culinaire français.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🌿</div>
+                    <h4>Produits frais</h4>
+                    <p>Un approvisionnement quotidien auprès de nos producteurs locaux.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">✨</div>
+                    <h4>Service chaleureux</h4>
+                    <p>Un accueil professionnel, souriant et profondément humain.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🏛️</div>
+                    <h4>Cadre authentique</h4>
+                    <p>L'élégance intemporelle de la pierre ancienne au cœur de Pézenas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews reveal">
+            <div class="section-header">
+                <span class="section-subtitle">Témoignages</span>
+                <h2 class="section-title">L'Expérience de nos <span>Invités</span></h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="reviews-container">
+                <div class="reviews-slider">
+                    <div class="review-slide active">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"Une excellente découverte. Cuisine raffinée, accueil chaleureux et cadre magnifique au cœur des vieilles pierres."</p>
+                        <span class="review-author">— Jean-Pierre R. (Avis Google)</span>
+                    </div>
+                    <div class="review-slide">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"Le personnel est extrêmement souriant et professionnel. Très bon rapport qualité/prix pour une telle finesse."</p>
+                        <span class="review-author">— Marie L. (Avis Google)</span>
+                    </div>
+                    <div class="review-slide">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"Une table incontournable à Pézenas. Les seiches à la rouille sont un pur délice. Nous reviendrons sans hésiter."</p>
+                        <span class="review-author">— Sophie & Marc T. (Avis Google)</span>
+                    </div>
+                </div>
+
+                <div class="reviews-global">
+                    Note globale : <strong>4,7 / 5</strong> basé sur <strong>666 avis vérifiés Google</strong>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery reveal">
+            <div class="section-header">
+                <span class="section-subtitle">Instantanés</span>
+                <h2 class="section-title">L'Amphitryon en <span>Images</span></h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-1">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Détail assiette gastronomique française" loading="lazy">
+                </div>
+                <div class="gallery-item gallery-item-2">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80" alt="Salle de restaurant lumineuse et élégante" loading="lazy">
+                </div>
+                <div class="gallery-item gallery-item-3">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=500&q=80" alt="Service du vin de l'Hérault" loading="lazy">
+                </div>
+                <div class="gallery-item gallery-item-4">
+                    <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?auto=format&fit=crop&w=700&q=80" alt="Terrasse extérieure ombragée" loading="lazy">
+                </div>
+                <div class="gallery-item gallery-item-5">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80" alt="Dessert gastronomique soigné" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="practical" class="practical-info reveal">
+            <div class="practical-grid">
+                <div class="info-card">
+                    <h3>Informations Pratiques</h3>
+                    <div class="info-details">
+                        <div class="info-row">
+                            <span>Adresse</span>
+                            <span>5 Rue Maréchal Plantavint, 34120 Pézenas</span>
+                        </div>
+                        <div class="info-row">
+                            <span>Téléphone</span>
+                            <span>04 67 90 11 84</span>
+                        </div>
+                        <div class="info-row">
+                            <span>Horaires d'ouverture</span>
+                            <span>Ouvert tous les soirs dès 19h30</span>
+                        </div>
+                        <div class="info-row">
+                            <span>Type de service</span>
+                            <span>Repas sur place uniquement</span>
+                        </div>
+                        <div class="info-row">
+                            <span>Vente à emporter / Livraison</span>
+                            <span>Non disponible</span>
+                        </div>
+                    </div>
+                    <div class="info-buttons">
+                        <a href="tel:0467901184" class="btn btn-dark">Appeler</a>
+                        <a href="https://maps.google.com/?q=5+Rue+Marechal+Plantavint+34120+Pezenas" target="_blank" rel="noopener" class="btn btn-gold">Itinéraire</a>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="section-subtitle" style="text-align: left;">Des réponses à vos questions</span>
+                    <h3 font-family="var(--font-title)" style="font-size: 2rem; margin-bottom: 2rem;">Foire Aux Questions</h3>
+                    
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <button class="faq-trigger">Proposez-vous une terrasse ?</button>
+                            <div class="faq-content">
+                                <p>Oui, nous disposons d'une agréable terrasse intimiste pour profiter de la douceur des soirées d'été au cœur du centre historique de Pézenas.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-trigger">Faut-il réserver à l'avance ?</button>
+                            <div class="faq-content">
+                                <p>La réservation est fortement conseillée, en particulier durant la saison estivale et les week-ends, afin de vous garantir la meilleure table.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-trigger">Quels sont vos plats emblématiques ?</button>
+                            <div class="faq-content">
+                                <p>Le Magret de Canard au miel de la région ainsi que nos Seiches à la Rouille à la mode languedocienne font la réputation de notre maison.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-trigger">Acceptez-vous les groupes ?</button>
+                            <div class="faq-content">
+                                <p>Nous accueillons avec plaisir les repas de famille ou de groupes. Merci de nous contacter directement par téléphone pour établir un menu adapté.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact reveal">
+            <div class="contact-container">
+                <div class="section-header" style="margin-bottom: 3rem;">
+                    <span class="section-subtitle">Réservation & Contact</span>
+                    <h2 class="section-title">Demande de <span>Table</span></h2>
+                    <div class="divider"></div>
+                </div>
+
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Merci pour votre message ! Notre équipe vous recontactera dans les plus brefs délais pour confirmer votre table.');">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Nom Complet</label>
+                            <input type="text" id="name" required placeholder="Ex: Jean Dupont">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresse Email</label>
+                            <input type="email" id="email" required placeholder="Ex: jean.dupont@gmail.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Numéro de Téléphone</label>
+                            <input type="tel" id="phone" required placeholder="Ex: 06 12 34 56 78">
+                        </div>
+                        <div class="form-group">
+                            <label for="date-guests">Date & Nombre de couverts</label>
+                            <input type="text" id="date-guests" placeholder="Ex: Ce soir, 3 personnes">
+                        </div>
+                        <div class="form-group form-group-full">
+                            <label for="message">Votre Message ou demande particulière</label>
+                            <textarea id="message" rows="4" placeholder="Précisez ici vos allergies ou préférences de placement (salle / terrasse)..."></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-gold">Envoyer la demande</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2>L'Amphitryon</h2>
+                <p style="margin-top: 1rem; max-width: 400px;">Une table gastronomique authentique valorisant le terroir et le savoir-faire culinaire français traditionnel à Pézenas.</p>
+            </div>
+            <div>
+                <h4 class="footer-heading">Contact & Accès</h4>
+                <p>5 Rue Maréchal Plantavint<br>34120 Pézenas</p>
+                <p style="margin-top: 0.5rem;">Tél: 04 67 90 11 84</p>
+            </div>
+            <div>
+                <h4 class="footer-heading">Suivez-nous</h4>
+                <p>Restez informé des suggestions du chef et de nos événements.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Suivez-nous sur Facebook">Facebook</a>
+                    <a href="#" aria-label="Suivez-nous sur Instagram">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 L'Amphitryon. Tous droits réservés.</p>
+            <p>Conçu avec raffinement et élégance.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // 1. GESTION DU SCROLL NAVBAR
+            const navbar = document.querySelector('.navbar');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+                
+                // Mettre à jour l'état actif des liens au scroll
+                let current = '';
+                const sections = document.querySelectorAll('section, header');
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (window.scrollY >= (sectionTop - 200)) {
+                        current = section.getAttribute('id') || '';
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    const href = link.getAttribute('href').substring(1);
+                    if (href === current || (current === '' && href === '#')) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            // 2. PARALLAX LÉGER SUR LE BG HERO
+            const heroBg = document.querySelector('.hero-bg');
+            window.addEventListener('scroll', () => {
+                const scrollOffset = window.scrollY;
+                if(scrollOffset < window.innerHeight) {
+                    heroBg.style.transform = `scale(1.05) translateY(${scrollOffset * 0.15}px)`;
+                }
+            });
+
+            // 3. MENU HAMBURGER MOBILE
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.nav-menu');
+
+            hamburger.addEventListener('click', () => {
+                const isOpen = navMenu.classList.toggle('active');
+                hamburger.classList.toggle('active');
+                hamburger.setAttribute('aria-expanded', isOpen);
+            });
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                    hamburger.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', false);
+                });
+            });
+
+            // 4. ANIMATION REVEAL AU SCROLL (Intersection Observer API)
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        revealObserver.unobserve(entry.target); // S'exécute une seule fois
+                    }
+                });
+            }, {
+                threshold: 0.15,
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            revealElements.forEach(element => {
+                revealObserver.observe(element);
+            });
+
+            // 5. SLIDER AUTOMATIQUE DES AVIS
+            const slides = document.querySelectorAll('.review-slide');
+            let currentSlide = 0;
+            
+            function nextSlide() {
+                slides[currentSlide].classList.remove('active');
+                currentSlide = (currentSlide + 1) % slides.length;
+                slides[currentSlide].classList.add('active');
+            }
+            
+            setInterval(nextSlide, 5000); // Changement toutes les 5 secondes
+
+            // 6. ACCORDÉON FAQ
+            const faqItems = document.querySelectorAll('.faq-item');
+
+            faqItems.forEach(item => {
+                const trigger = item.querySelector('.faq-trigger');
+                const content = item.querySelector('.faq-content');
+
+                trigger.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    
+                    // Fermer les autres éléments ouverts
+                    faqItems.forEach(otherItem => {
+                        otherItem.classList.remove('active');
+                        otherItem.querySelector('.faq-content').style.maxHeight = null;
+                    });
+
+                    // Activer ou désactiver l'élément courant
+                    if (!isActive) {
+                        item.classList.add('active');
+                        content.style.maxHeight = content.scrollHeight + "px";
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
